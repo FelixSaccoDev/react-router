@@ -9,12 +9,8 @@
     "Ryan Florence"
   ],
   "files": [
-    "BrowserRouter.js",
     "Core.js",
-    "HashRouter.js",
-    "Link.js",
     "MemoryRouter.js",
-    "NavLink.js",
     "Prompt.js",
     "Redirect.js",
     "Route.js",
